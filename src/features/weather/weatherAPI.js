@@ -29,7 +29,7 @@ export const fetchForecast = async (city) => {
 export const searchCities = async (query) => {
   // You can use OpenWeatherMap's Geocoding API: http://api.openweathermap.org/geo/1.0/direct?q={city}&limit=5
   const response = await axios.get(
-    "http://api.openweathermap.org/geo/1.0/direct",
+    "https://api.openweathermap.org/geo/1.0/direct",
     {
       params: {
         q: query,
